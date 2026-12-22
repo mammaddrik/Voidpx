@@ -282,6 +282,12 @@
     "palette": ["#000000", "#ffffff"]
   },
   {
+    "file": "Gift.png",
+    "title": "Christmas Gift",
+    "category": "Objects",
+    "palette": ["#000000", "#c43315", "#f1bf3a"]
+  },
+  {
     "file": "Guts.png",
     "title": "Guts",
     "category": "Characters",
