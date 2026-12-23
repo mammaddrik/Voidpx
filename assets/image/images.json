@@ -456,6 +456,12 @@
     "palette": ["#c94900", "#e6a800", "#ff9c35", "#ffb364", "#e1e167", "#ffcd98", "#fff298", "#ffffff"]
   },
   {
+    "file": "Orange_2.png",
+    "title": "Orange",
+    "category": "Food",
+    "palette": ["#000000", "#644635", "#0d6644", "#5d605f", "#fc8042"]
+  },
+  {
     "file": "PacMan.png",
     "title": "PacMan",
     "category": "Characters",
