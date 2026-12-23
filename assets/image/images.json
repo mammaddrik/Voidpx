@@ -6,6 +6,12 @@
     "palette": ["#8511f3", "#9f11f2", "#e94deb", "#c064f6", "#dd79fe", "#fea7ff", "#ffd7f8", "#ffffff"]
   },
   {
+    "file": "Apple.png",
+    "title": "Apple",
+    "category": "Food",
+    "palette": ["#000000", "#2f6740", "#9d2622", "#bc2f28", "#df4c2a", "#f47359", "#458e4e"]
+  },
+  {
     "file": "Arcade.png",
     "title": "Arcade Machine",
     "category": "Objects",
