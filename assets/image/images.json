@@ -468,6 +468,12 @@
     "palette": ["#000000", "#926c65", "#65dd6c", "#9318d4", "#8e8e8e", "#ec9eb8", "#ffffff"]
   },
   {
+    "file": "PC.png",
+    "title": "Old PC",
+    "category": "Objects",
+    "palette": ["#000000", "#f9e39f", "#fffee2", "#ffffff"]
+  },
+  {
     "file": "Penguins.png",
     "title": "Penguins",
     "category": "Animals",
