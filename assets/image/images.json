@@ -102,6 +102,12 @@
     "palette": ["#16020a", "#083a00", "#39242d", "#008c0f", "#31d543", "#ffd931", "#2966a7", "#d6bec5", "#8accff", "#b5ebff", "#ffffff"]
   },
   {
+    "file": "Carrot.png",
+    "title": "Carrot",
+    "category": "Food",
+    "palette": ["#000000", "#017b17", "#d75204", "#f66500", "#fe7e23", "#029815"]
+  },
+  {
     "file": "Cat.png",
     "title": "Cat",
     "category": "Animals",
