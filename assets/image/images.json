@@ -18,6 +18,12 @@
     "palette": ["#3bba64", "#32d96f", "#693189", "#815e95", "#8553a1", "#b971db", "#f357da", "#7ea4d4", "#a7ff99", "#ff93ee", "#f6bced", "#99d9ff", "#a2cde7", "#bfe5f0", "#dbf7ff", "#ffffff"]
   },
   {
+    "file": "Banana.png",
+    "title": "Banana",
+    "category": "Objects",
+    "palette": ["#000000", "#9aa82f", "#d29315", "#f5c709", "#f7ec4b", "#dfd1ab", "#eee6be"]
+  },
+  {
     "file": "Band_Aids.png",
     "title": "Band Aids",
     "category": "Items",
